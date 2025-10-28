@@ -1,0 +1,12 @@
+# Node
+node_modules/
+.env
+uploads/
+*.log
+
+# Python/venv (if any future backend)
+venv/
+
+# Editor configs
+.vscode/
+.idea/
